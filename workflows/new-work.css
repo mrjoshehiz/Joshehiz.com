@@ -1,0 +1,34 @@
+
+.case-copy { padding: 1.25rem 0; }
+.case-copy h2 {
+  margin: 0 0 .85rem;
+  color: var(--accent);
+  font: 400 clamp(1.6rem, 4vw, 2.5rem)/1.1 Georgia, serif;
+}
+.case-copy > p {
+  color: #dedbd6;
+  line-height: 1.62;
+  max-width: 64ch;
+  margin: 0 0 1.5rem;
+}
+.case-panels figure, .case-frames figure { margin: 0; min-width: 0; }
+.case-panels img, .case-overview img { display: block; width: 100%; height: auto; border-radius: 5px; margin-bottom: 1rem; }
+.case-overview summary { color: var(--accent); cursor: pointer; padding: .65rem 0; }
+.case-frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; }
+.case-frames figure { background: #211f1e; border-radius: 8px; overflow: hidden; }
+.case-frames img { display: block; width: 100%; height: 12rem; object-fit: contain; background: #151413; }
+.case-frames figcaption { line-height: 1.45; padding: .85rem; }
+.case-frames time { display: block; color: var(--accent); font: .85rem ui-monospace, monospace; }
+.case-frames p { margin: .4em 0 0; color: #d5d2ce; }
+
+.reviewed-study { background: linear-gradient(var(--study-shade), #10100f 36rem); }
+.reviewed-section { border-top: 1px solid rgb(255 255 255 / 14%); padding-block: 2rem; }
+.reviewed-section h3 { margin: 1.25rem 0 .35rem; font-size: 1.125rem; }
+.reviewed-section .case-frames { margin-top: 1.2rem; }
+.reviewed-section .case-frames img { height: auto; aspect-ratio: 16 / 9; }
+.reviewed-section .reviewed-portrait img { aspect-ratio: 9 / 13; }
+.reviewed-objective, .reviewed-production { margin: 0; padding: 1rem; border-radius: .5rem; background: rgb(255 255 255 / 6%); }
+.reviewed-objective h3 { margin-top: 0; }
+.reviewed-objective p { margin-bottom: 0; line-height: 1.6; }
+.reviewed-production img { width: 100%; height: auto; display: block; }
+.reviewed-production figcaption { margin-top: .75rem; }
